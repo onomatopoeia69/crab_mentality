@@ -4,10 +4,29 @@ fn bigger(a: i32, b: i32) -> i32 {
     // Do not use:
     // - another function call
     // - additional variables
+
+    if a > b {
+        a
+    }
+    else if a < b {
+        b 
+    }else {
+       a
+    }
+
+
 }
 
 fn main() {
     // You can optionally experiment here.
+ 
+    let a = 2;
+    let b = 3;
+    let answer = bigger(a,b);
+
+    println!("The bigger between {a} and {b} is {answer}");
+
+
 }
 
 // Don't mind this for now :)

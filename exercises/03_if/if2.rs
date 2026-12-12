@@ -2,13 +2,26 @@
 fn picky_eater(food: &str) -> &str {
     if food == "strawberry" {
         "Yummy!"
+    } else if food == "potato" {
+      "I guess I can eat that."
     } else {
-        1
+        "No thanks!"
     }
 }
 
 fn main() {
     // You can optionally experiment here.
+
+    let food = ["spaghetti","ice-cream","strawberry","potato"];
+
+     for i in 0..food.len() {
+
+      println!("The food is {}", food[i]);
+      println!("and that is {}", picky_eater(food[i]));
+    }
+
+
+
 }
 
 // TODO: Read the tests to understand the desired behavior.
@@ -35,3 +48,5 @@ mod tests {
         assert_eq!(picky_eater("literally anything"), "No thanks!");
     }
 }
+
+
