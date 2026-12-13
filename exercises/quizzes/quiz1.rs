@@ -12,8 +12,25 @@
 // the quantity bought.
 // fn calculate_price_of_apples(???) -> ??? { ??? }
 
+fn calculate_price_of_apples(apple:i32) -> i32 {
+
+    let original_price = 2;
+    let discounted_price = 1;
+
+    if apple > 40 {
+        apple * discounted_price
+    }else{
+        apple * original_price
+    }
+
+}
+
 fn main() {
     // You can optionally experiment here.
+
+    let apples = 2; 
+
+    println!("The price must be {}",calculate_price_of_apples(apples));
 }
 
 // Don't change the tests!
